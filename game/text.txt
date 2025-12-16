@@ -1,0 +1,3 @@
+mygcc -o v visible.c grid.c -lm -lncurses -I. -I../libcs50 -L../libcs50 -lcs50-given 
+
+the line above is used to compile v.c

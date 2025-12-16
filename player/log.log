@@ -1,0 +1,43 @@
+START OF LOG
+message_init: ready at port '54847'
+message_send: TO 127.0.1.1:44360
+message_send: 1 lines:
+PLAY ahmad
+message_loop: message ready on socket
+message_loop: FROM 127.0.0.1:44360
+message_loop: 1 lines:
+OK B
+message_loop: message ready on socket
+message_loop: FROM 127.0.0.1:44360
+message_loop: 1 lines:
+GRID 21 79
+message_loop: message ready on socket
+message_loop: FROM 127.0.0.1:44360
+message_loop: 1 lines:
+GOLD 0 0 250
+message_loop: message ready on socket
+message_loop: FROM 127.0.0.1:44360
+message_loop: 22 lines:
+DISPLAY
+                                                                               
+                                                                               
+                                                                               
+                                                                               
+                                                                               
+                                                                               
+                                                                               
+                                                                               
+                                                                               
+                                                                               
+                                                                               
+                                                                               
+                           ------------+                                       
+                            ...........|                                       
+                            ...........|                                       
+                            +..........|                                       
+                            |*..*......#                                       
+                            |B........*|                                       
+                            |..........|                                       
+                            |..........|                                       
+                            +----------                                        
+
